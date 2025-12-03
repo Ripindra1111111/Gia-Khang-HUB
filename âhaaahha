@@ -62,6 +62,14 @@ local Button = Section:AddButton({
 	end
 })
 local Button = Section:AddButton({
+	["Title"] = "LOL HUB",
+	["Content"] = "Máy Mạnh còn ko thì bay",
+	["Icon"] = "rbxassetid://16932740082",
+	["Callback"] = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/1f0yt/community/main/neon"))()
+	end
+})
+local Button = Section:AddButton({
 	["Title"] = "Tuan Anh IOS HUB",
 	["Content"] = "Máy Mạnh còn ko thì bay",
 	["Icon"] = "rbxassetid://16932740082",
